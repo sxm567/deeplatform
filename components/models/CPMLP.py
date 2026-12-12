@@ -24,8 +24,9 @@ class MLPBlock(nn.Module):
 
 @R.model.register('CPMLP')
 class Model(nn.Module):
-    def __init__(self, d_ff, d_model, charge_discharge_length, early_cycle_threshold,
-                 dropout, e_layers, d_layers):
+    def __init__(self, d_ff=256, d_model=128,
+                 charge_discharge_length=300, early_cycle_threshold=100,
+                 dropout=0, e_layers=4, d_layers=2):
         super(Model, self).__init__()
         self.d_ff = d_ff
         self.d_model = d_model

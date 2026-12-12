@@ -54,6 +54,7 @@ optimizers:
     model: "@model" #组件的嵌套
     lr: "@lr"
     used_parameters: #这里可以更改哪一层有梯度
+      - adapter
       - head_output
 
 schedulers:
